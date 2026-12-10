@@ -69,10 +69,10 @@ const GoogleAiApi = async(message, signal) =>{
       "x-goog-api-key": `${process.env.GEMINI_API_KEY}`
     },
     body: JSON.stringify({
-      model: "gemini-3.5-flash-lite",  // "gemini-3.6-flash", ,
+      model: "gemini-3.5-flash-lite", // "gemini-4-hydrogen",
       input: message,
       system_instruction: "For current or time-sensitive questions, use Google Search and cite sources when available.",
-      tools: [{ type: "google_search" }],
+      // tools: [{ type: "google_search" }],
     })
   };
 
