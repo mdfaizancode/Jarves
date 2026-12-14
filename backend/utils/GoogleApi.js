@@ -1,60 +1,8 @@
-// import "dotenv/config";
-
-// const GoogleAiApi = async (message) => {
-//   const options = {
-//     method: "POST",
-//     headers: {
-//       "Content-Type": "application/json",
-//       "x-goog-api-key": process.env.GEMINI_API_KEY,
-//     },
-//     body: JSON.stringify({
-//       model: "gemini-3.5-flash-lite",
-//       input: message,
-//       tools: [{ type: "google_search" }], // live web search ON
-//     }),
-//   };
-
-//   try {
-//     const response = await fetch(
-//       "https://generativelanguage.googleapis.com/v1beta/interactions",
-//       options
-//     );
-//     const data = await response.json();
-
-//     if (!response.ok) {
-//       console.log("Gemini error:", JSON.stringify(data, null, 2));
-//       throw new Error(data.error?.message || "Gemini API failed");
-//     }
-
-//     // Search ke saath multiple steps aate hain, isliye saare model_output ka text jodo
-//     const replyText = data.steps
-//       ?.filter((step) => step.type === "model_output")
-//       .flatMap((step) => step.content || [])
-//       .filter((c) => c.type === "text")
-//       .map((c) => c.text)
-//       .join("\n");
-
-//     console.log(replyText);
-//     return replyText;
-//   } catch (err) {
-//     console.log(err);
-//     throw err;
-//   }
-// };
-
-// export default GoogleAiApi;
 
 
 
 
 
-
-
-
-
-
-
-//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
 import "dotenv/config";
@@ -124,3 +72,130 @@ try {
 };
 
 export default GoogleAiApi;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import "dotenv/config";
+
+// const GoogleAiApi = async (message) => {
+//   const options = {
+//     method: "POST",
+//     headers: {
+//       "Content-Type": "application/json",
+//       "x-goog-api-key": process.env.GEMINI_API_KEY,
+//     },
+//     body: JSON.stringify({
+//       model: "gemini-3.5-flash-lite",
+//       input: message,
+//       //tools: [{ type: "google_search" }], // live web search ON
+//     }),
+//   };
+
+//   try {
+//     const response = await fetch(
+//       "https://generativelanguage.googleapis.com/v1beta/interactions",
+//       options
+//     );
+//     const data = await response.json();
+
+//     if (!response.ok) {
+//       console.log("Gemini error:", JSON.stringify(data, null, 2));
+//       throw new Error(data.error?.message || "Gemini API failed");
+//     }
+
+//     // Search ke saath multiple steps aate hain, isliye saare model_output ka text jodo
+//     const replyText = data.steps
+//       ?.filter((step) => step.type === "model_output")
+//       .flatMap((step) => step.content || [])
+//       .filter((c) => c.type === "text")
+//       .map((c) => c.text)
+//       .join("\n");
+
+//     console.log(replyText);
+//     return replyText;
+//   } catch (err) {
+//     console.log(err);
+//     throw err;
+//   }
+// };
+
+// export default GoogleAiApi;
+
+
+
+
+
+
+
+
+
+
+
+
